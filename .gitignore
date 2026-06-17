@@ -1,0 +1,12 @@
+# Ignore dependency folders ng backend at frontend
+f&b-backend/node_modules/
+inv-system/node_modules/
+inv-system/dist/
+
+# Ignore local environment variables para safe ang db credentials mo pre
+.env
+f&b-backend/.env
+
+# System files
+.DS_Store
+Thumbs.db
